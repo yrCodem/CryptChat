@@ -9,5 +9,4 @@ A web-based messaging application with end-to-end encryption (E2EE).
 - React (client)
 - AES + RSA encryption (client-side)
 
-## Status
-🚧 In active development (10-day build sprint)
+
